@@ -3,7 +3,7 @@
 
 **Abstract** 
 
-_the vast diversity of art in Indonesia generates much interest both domestically and internationally. One of the prominent cultures is Cirebon Mask. There are five types of Cirebon masks: Panji, Samba, Rumyang, Tumenggung, and Klana. In this research, Cirebon masks are classified using digital images processing techniques using Scale-Invariant Feature Transform, while K-Nearest Neighbour, Support Vector Machines and Random Forest as the classifier. The best result is obtained by Support Vector Machine and Random Forest._
+_The vast diversity of art in Indonesia generates much interest both domestically and internationally. One of the prominent cultures is Cirebon Mask. There are five types of Cirebon masks: Panji, Samba, Rumyang, Tumenggung, and Klana. In this research, Cirebon masks are classified using digital images processing techniques using Scale-Invariant Feature Transform, while K-Nearest Neighbour, Support Vector Machines, and Random Forest as the classifier. The best result is obtained by Support Vector Machine and Random Forest._
 
 ## Methodology
 * **Data Collection**
